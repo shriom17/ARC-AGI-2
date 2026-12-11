@@ -6,7 +6,7 @@ An experimental ARC-AGI-2 solving pipeline built around a pretrained **Qwen3-4B 
 
 ## Architecture
 
-![ARC-AGI-2 pipeline architecture](assets/architecture.png)
+![ARC-AGI-2 Architecture](assets/architecture.jpeg)
 
 The pipeline is organized into five practical stages:
 
